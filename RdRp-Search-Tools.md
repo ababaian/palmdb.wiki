@@ -1,5 +1,5 @@
 ## `palm_annot`
-Primary search and annotation method for `palmDB` [GH repo](https://github.com/rcedgar/palm_annot]
+Primary search and annotation method for `palmDB` [GH repo](https://github.com/rcedgar/palm_annot)
 
 ## "Standard HMMs" + `hmmscan`
 The widely used hidden markov models (HMMs) are available in [Interpro](https://www.ebi.ac.uk/interpro/search/text/viral%20rdrp/?page=1#table) (formerly PFAM).
