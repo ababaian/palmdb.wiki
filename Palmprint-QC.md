@@ -84,7 +84,7 @@ Two "valid" palmprints, as reported by `palm_annot`; but only one of the `C` dom
 
 <img src="img/palmprint_qc_b.png" width="800">
 
-<br>
+...
 
 A collection of palmprints clustered together. Which one is the appropriate centroid? `b)` could be assigned as such, based only on sequence, but this may not be biologically significant as some of those domains may be false positives or spurious.
 
