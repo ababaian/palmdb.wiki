@@ -84,7 +84,7 @@ Exhibit B. Centroid ambiguity.
 
 <img src="img/palmprint_qc_b.png" width="800">
 
-A collection of palmprints clustered together. `b)` is assigned as the centroid, but if this is not biologically significant then it could be incorrect.
+A collection of palmprints clustered together. Which one is the appropriate centroid? `b)` could be assigned as such, based only on sequence, but this may not be biologically significant as some of those domains may be false positives or spurious.
 
 **Example**
 
