@@ -72,7 +72,7 @@ With the regards to the others, all palmprints with X-runs in them were aggregat
 
 Biological processes typically rearrange genomic sequences by adding, removing and duplicating pieces of it. This could happen within or around the boundaries of where the `A`, `B` and `C` domains are present, leading to the incorrect annotation and clustering of these domains.
 
-Situation A. Domain ambiguity.
+**Situation A. Domain ambiguity.**
 
 <img src="img/palmprint_qc_a.png" width="800">
 
@@ -80,9 +80,11 @@ Two "valid" palmprints, as reported by `palm_annot`; but only one of the `C` dom
 
 *\* disregarding domain promiscuity, which could well be a thing*
 
-Exhibit B. Centroid ambiguity.
+**Situation B. Centroid ambiguity.**
 
 <img src="img/palmprint_qc_b.png" width="800">
+
+  
 
 A collection of palmprints clustered together. Which one is the appropriate centroid? `b)` could be assigned as such, based only on sequence, but this may not be biologically significant as some of those domains may be false positives or spurious.
 
