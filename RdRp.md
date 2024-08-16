@@ -1,6 +1,6 @@
 # Challenges to analyzing `RdRp`
 
-The viral RNA dependent RNA polymerase (`RdRp`) gene encodes for the RdRp protein responsible for copying the genome of an RNA virus. Almost all RNA viruses make an RdRp protein ([Wikipedia article on RdRp](https://en.wikipedia.org/wiki/RNA-dependent_RNA_polymerase)). Exceptions include RNA [retroviruses](https://en.wikipedia.org/wiki/Retrovirus), where the replciase is a [reverse transcriptase (RT)](https://en.wikipedia.org/wiki/Reverse_transcriptase), and satellite viruses such as [Hepatitis Delta Virus](https://pubmed.ncbi.nlm.nih.gov/34234753/) which use cellular host polymerases or helper viruses for their replication.
+The viral RNA dependent RNA polymerase (`RdRp`) gene encodes for the RdRp protein responsible for copying the genome of an RNA virus. Almost all RNA viruses make an RdRp protein ([Wikipedia article on RdRp](https://en.wikipedia.org/wiki/RNA-dependent_RNA_polymerase)). Exceptions include RNA [retroviruses](https://en.wikipedia.org/wiki/Retrovirus), where the replicase is a [reverse transcriptase (RT)](https://en.wikipedia.org/wiki/Reverse_transcriptase), and satellite viruses such as [Hepatitis Delta Virus](https://pubmed.ncbi.nlm.nih.gov/34234753/) which use cellular host polymerases or helper viruses for their replication.
 
 For an extended discussion see: [Edgar, 2023.](https://academic.oup.com/ve/article/9/2/vead063/7382111)
 
