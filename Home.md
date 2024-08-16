@@ -7,3 +7,4 @@ Current Release: `2023-04-26`
 - [Why barcodes?](Molecular-Barcodes)
 - [Palmprints & Palmcores](Palms)
 - [RdRp Search Tools](RdRp-Search-Tools)
+- [Palmprint QC](Palmprint-QC)
