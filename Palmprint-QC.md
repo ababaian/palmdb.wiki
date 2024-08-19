@@ -67,7 +67,7 @@ XXXVASGEKTTKIGNSYANVALITTVLAKIEQQIPDLRVTHLRVDGDDNVI
 
 Some on the palmprints manually inspected turned out to show `NO_PROVENANCE`.
 
-With the regards to the others, all palmprints with X-runs in them were aggregated and counted to get a sense of their distribution. A run of **5 or more** Xs in a sequence was arbitrarily chosen as the treshold to exclude them from being a valid palmprint; about 0.01% of the total number of palmprints found in palmdb2 fir this criteria and are such marked as `BIG_GAP`.
+With the regards to the others, all palmprints with X-runs in them were aggregated and counted to get a sense of their distribution. A run of **5 or more** Xs in a sequence was arbitrarily chosen as the treshold to exclude them from being a valid palmprint; about 0.01% of the total number of palmprints found in the `palmdb2` table for this criteria and are such marked as `BIG_GAP`.
 
 ### Presumed Indels, Sequence Repeats, ...
 
